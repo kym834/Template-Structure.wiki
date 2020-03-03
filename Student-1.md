@@ -1,1 +1,3 @@
-Hello my name is John Smith 
+Hello my name is John Smith. 
+
+Welcome to my lab book!
