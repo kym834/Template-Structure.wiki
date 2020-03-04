@@ -1,4 +1,4 @@
-# Home
+# Background
 # Blog
 # Laboratory Notebooks
 * [Student 1](www.google.com.au)
