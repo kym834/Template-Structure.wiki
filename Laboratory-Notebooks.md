@@ -1,1 +1,0 @@
-Links to laboratory notebooks for each student can be found below
