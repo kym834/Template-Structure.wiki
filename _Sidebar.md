@@ -4,4 +4,4 @@
 # Laboratory Notebooks
 [John Smith](https://github.com/kym834/Template-Structure/wiki/John-Smith's-Laboratory-Notebook)
 
-[Jane Doe](https://github.com/kym834/Template-Structure/wiki/Jane-Doe-Laboratory-Notebook)
+[Jane Doe](https://github.com/kym834/Template-Structure/wiki/Jane-Doe's-Laboratory-Notebook)
