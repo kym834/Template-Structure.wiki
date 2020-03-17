@@ -28,17 +28,12 @@ Step 3: etc
 ### TLC 
 Insert image here. Note the solvent system and Rf values as well
 
-### Description of product
-The product was a red oil
+### Product table
 
-### Theoretical yield
-number of moles (mol) x  molecular weight of product (g/mol) = xx (grams)
+| Description of product | Theoretical yield | Experimental yield | Percentage yield |
+| :---: | :---: | :---: | :---: |
+| Red oil | [number of moles (mol) x  molecular weight of product (grams/mol) = xx (grams)] | [mass of product obtained (grams)] | [experimental yield (grams) / theoretical yield (grams) x 100 = xx %] |
 
-### Experimental yield
-xx grams
-
-### Percentage yield
-Experimental (grams) / Theoretical (grams) x 100 = xx %
 
 ### Data
 Insert image or values here and then upload the raw data file under the code tab.
