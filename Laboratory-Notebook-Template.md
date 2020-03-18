@@ -2,7 +2,7 @@
 - Once the experiment is completed please remove the ON-GOING EXPERIMENT tag.
 
 ### Purpose
-[Write the purpose of doing this experiment?] 
+[What is the purpose of doing this experiment?] 
 - What are you trying to find out or achieve? 
 - What is your hypothesis? 
 - What is the rationale behind conducting this particular experiment? 
@@ -19,11 +19,11 @@
 | Hazards | [hazard statements] | [hazard statements] | [hazard statements] | [hazard statements] | 
 | Equivalents | [x] | [x] | [x] | solvent |
 | Molecular weight | [x] g/mol | [x] g/mol | [x] g/mol | - |
-| mass | [x] g | [x] g | [x] g | - |
+| Mass | [x] g | [x] g | [x] g | - |
 | Density | [x] g/mL | [x] g/mL | [x] g/mL | - |
 | Concentration | [x] M | [x] M | [x] M | - |
 | Volume | [x] mL | [x] mL | [x] mL | [x] mL |
-| number of moles | [x] mmol | [x] mmol | [x] mmol | - |
+| Number of moles | [x] mmol | [x] mmol | [x] mmol | - |
 
 - This table should be filled out for each reaction that you do.
 - Hazards, equivalents, the molecular weight and the number of mole should always be filled in.
@@ -46,8 +46,9 @@ Step 3: [What was the next step you did?][Observations]
 - keep adding steps as required
 
 ### Reaction Monitoring
+[insert image or text here]
 - if you use thin layer chromatography to monitor the reaction, take a photo and insert it in here. Make sure to note the solvent system you used, how you visualised the spots and the R<sub>f</sub> values of any spots.
-- if the reaction is monitored in an alternative way provided details here.
+- if the reaction is monitored in an alternative way provided those details here.
 
 ### Product table
 
@@ -57,7 +58,13 @@ Step 3: [What was the next step you did?][Observations]
 - this table should be filled in for each reaction you do.
 
 ### Analytical data
-- if any analytical information is collected for the product upload an image of the spectra.
+- if any analytical information is collected for the product upload an image of the spectra or link to where it can be found.
+- if you have raw data you can add this as a file under the 'code table and then link to it here.
 
 ### Reference
 - List any references here that are relevant to the experiment.
+
+1. [author(s). (year). title. Journal or source in italics, volume(issue), page(s), DOI, link to URL]
+- This referencing style is Harvard with the addition of the DOI and a link to the URL where the paper can be accessed.
+- Please use the format below for references including all authors.
+2. [Last name, First initial. Last name, First initial. (year). title. _Journal or Source_, volume(issue), pp. . DOI. link to URL]
