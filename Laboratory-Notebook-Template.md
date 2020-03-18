@@ -1,5 +1,10 @@
-[Date] **ON-GOING EXPERIMENT** 
+[Title of experiment] **ON-GOING EXPERIMENT** 
+- format: institution-experiment number-repeat number eg. USYD-0001-0001 indicates experiment 1 conducted for the first time at the University of Sydney. If we were to repeat this experiment, say to upscale it, the title would be USYD-0001-0002 indicating experiment 1 was conducted for the second time at the University of Sydney.
 - Once the experiment is completed please remove the ON-GOING EXPERIMENT tag.
+
+[Date]
+
+[Name(s)]
 
 ### Purpose
 [What is the purpose of doing this experiment?] 
